@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نوید سلامتی | محصولات رژیمی و بدون قند</title>
+<meta name="description" content="فروشگاه نوید سلامتی، عرضه‌کننده محصولات رژیمی و بدون قند. مدیریت: فلاحتی.">
+<meta name="theme-color" content="#0f5132">
+<link rel="manifest" href="manifest.json">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0f5132;--green-dark:#0a3a24;--green-light:#1f6f5c;
+  --silver:#c0c6cc;--silver-dark:#8a949c;--cream:#fbf8f0;--cream-dark:#f0ebdd;
+  --gold:#c9a227;--text-dark:#1c2a22;--white:#fff;
+  --shadow:0 10px 30px rgba(15,81,50,.12);--shadow-hover:0 18px 45px rgba(15,81,50,.22);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Vazirmatn',sans-serif;background:var(--cream);color:var(--text-dark);line-height:1.85;padding-bottom:140px;overflow-x:hidden;transition:.3s;}
+body.dark{--cream:#121a16;--cream-dark:#1a251f;--text-dark:#eef3ee;--white:#1c2822;background:#121a16;color:#eef3ee;}
+body::before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(55% 40% at 85% 10%,rgba(192,198,204,.25),transparent 70%),radial-gradient(50% 35% at 10% 90%,rgba(15,81,50,.22),transparent 70%),radial-gradient(40% 30% at 50% 50%,rgba(201,162,39,.08),transparent 70%);}
+body::after{content:"";position:fixed;inset:0;z-index:-2;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'><path d='M0,400 Q200,300 400,400 T800,400' fill='none' stroke='%23c0c6cc' stroke-opacity='0.18' stroke-width='2'/><path d='M0,500 Q200,400 400,500 T800,500' fill='none' stroke='%230f5132' stroke-opacity='0.10' stroke-width='1.5'/></svg>");background-repeat:repeat-y;background-size:cover;}
+.top-strip{background:linear-gradient(90deg,var(--green-dark),var(--green),var(--green-dark));color:var(--silver);font-size:.78rem;padding:9px 16px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;border-bottom:2px solid var(--silver);}
+header{background:linear-gradient(135deg,var(--green-dark),var(--green),var(--green-dark));color:var(--silver);text-align:center;padding:34px 18px 28px;border-bottom:4px solid var(--silver);position:relative;overflow:hidden;}
+header::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(192,198,204,.25),transparent 55%),radial-gradient(circle at 80% 80%,rgba(201,162,39,.2),transparent 52%);}
+.logo-wrap{position:relative;display:inline-flex;flex-direction:column;align-items:center;gap:8px;}
+.logo-svg{width:120px;height:120px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45));animation:float 5s ease-in-out infinite;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+header h1{font-size:2.1rem;font-weight:900;color:var(--silver);letter-spacing:3px;text-shadow:0 2px 10px rgba(0,0,0,.35);}
+header p{font-size:.92rem;color:#e4e8eb;font-weight:300;}
+.badge{display:inline-block;margin-top:12px;background:linear-gradient(135deg,var(--silver),#e4e8eb);color:var(--green-dark);padding:6px 18px;border-radius:30px;font-weight:700;font-size:.82rem;box-shadow:0 4px 12px rgba(192,198,204,.35);}
+.welcome-bar{background:linear-gradient(90deg,var(--silver),#eef1f3,var(--silver));color:var(--green-dark);text-align:center;padding:8px;font-weight:700;font-size:.85rem;}
+.toolbar{display:flex;justify-content:center;gap:8px;padding:10px;flex-wrap:wrap;position:sticky;top:0;z-index:60;background:rgba(251,248,240,.95);backdrop-filter:blur(8px);border-bottom:2px solid var(--silver);}
+body.dark .toolbar{background:rgba(18,26,22,.95);}
+.toolbar input{flex:1;max-width:420px;padding:10px 14px;border-radius:12px;border:1px solid var(--silver);font-family:inherit;font-size:.88rem;background:var(--white);color:var(--text-dark);}
+.toolbar button{background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--silver);border:none;padding:10px 14px;border-radius:12px;font-family:inherit;font-weight:700;cursor:pointer;font-size:.85rem;}
+nav{background:var(--cream-dark);padding:8px;text-align:center;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;border-bottom:2px solid var(--silver);}
+nav a{color:var(--green);text-decoration:none;font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:9px;cursor:pointer;}
+nav a:hover,nav a.active{background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--silver);}
+body.dark nav a{color:var(--silver);}
+.page{display:none;animation:fadeIn .4s ease;}
+.page.active{display:block;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:none;}}
+section{max-width:1100px;margin:0 auto;padding:28px 16px;}
+.section-title{text-align:center;font-size:1.5rem;font-weight:900;color:var(--green);margin-bottom:6px;}
+body.dark .section-title{color:var(--silver);}
+.divider{width:90px;height:3px;background:linear-gradient(90deg,var(--silver),var(--green));margin:8px auto 20px;border-radius:3px;}
+.showcase{overflow:hidden;position:relative;margin:16px 0;}
+.showcase-track{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);gap:14px;animation:scrollShowcase 32s linear infinite;width:max-content;}
+.showcase:hover .showcase-track{animation-play-state:paused;}
+@keyframes scrollShowcase{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.mini-card{width:200px;background:rgba(255,255,255,.96);border-radius:18px;padding:12px;box-shadow:var(--shadow);border:1px solid #e8e2d4;text-align:center;}
+body.dark .mini-card{background:rgba(28,40,34,.96);border-color:#2d3d35;}
+.mini-icon{font-size:3rem;margin-bottom:6px;}
+.mini-card h4{font-size:.85rem;color:var(--green);margin-bottom:4px;}
+body.dark .mini-card h4{color:var(--silver);}
+.mini-card .p{font-size:.8rem;font-weight:900;color:var(--green-light);}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;}
+.card{background:rgba(255,255,255,.96);border-radius:22px;padding:16px;box-shadow:var(--shadow);border:1px solid #e8e2d4;display:flex;flex-direction:column;transition:.28s;position:relative;overflow:hidden;}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow-hover);}
+body.dark .card{background:rgba(28,40,34,.96);border-color:#2d3d35;}
+.card-icon-wrap{width:100%;height:200px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fff,#f2f5f2);border-radius:22px;margin-bottom:10px;border:2px solid #eef1f3;}
+body.dark .card-icon-wrap{background:linear-gradient(180deg,#1e2a24,#16201b);border-color:#2d3d35;}
+.card-icon-big{font-size:5rem;}
+.card h3{font-size:1rem;color:var(--green);text-align:center;margin-bottom:4px;}
+body.dark .card h3{color:var(--silver);}
+.card p.desc{font-size:.76rem;color:#5a6a60;text-align:center;margin-bottom:6px;}
+body.dark .card p.desc{color:#a9b8af;}
+.badges{display:flex;justify-content:center;gap:6px;margin-bottom:6px;flex-wrap:wrap;}
+.tag{font-size:.65rem;padding:3px 8px;border-radius:20px;font-weight:700;}
+.tag.sugar-free{background:#e6f5ec;color:#0f5132;}
+.tag.diet{background:#eef1f3;color:#3a4a42;}
+.tag.protein{background:#fff3d6;color:#7a5c00;}
+.price{text-align:center;font-size:1.02rem;font-weight:900;color:var(--green-light);margin-bottom:6px;}
+body.dark .price{color:#7fd1a8;}
+.stock{text-align:center;font-size:.72rem;color:#3a4a42;margin-bottom:8px;font-weight:700;}
+body.dark .stock{color:#a9b8af;}
+.qty-control{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px;}
+.qty-btn{width:38px;height:38px;border-radius:50%;border:none;font-size:1.3rem;font-weight:900;cursor:pointer;background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--silver);}
+.qty-btn.plus{background:linear-gradient(135deg,var(--silver),#aab2b9);color:var(--green-dark);}
+.qty-display{min-width:95px;text-align:center;font-weight:700;font-size:.84rem;background:var(--cream-dark);padding:7px 12px;border-radius:11px;border:1px solid var(--silver);}
+button.add{width:100%;background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--silver);border:none;padding:11px;border-radius:11px;font-weight:700;cursor:pointer;font-family:inherit;font-size:.84rem;}
+button.add:hover{background:var(--green-dark);}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0;}
+.feature{background:rgba(255,255,255,.92);border-radius:16px;padding:16px;text-align:center;border:1px solid #e8e2d4;font-size:.82rem;box-shadow:var(--shadow);}
+body.dark .feature{background:rgba(28,40,34,.92);border-color:#2d3d35;}
+.feature b{display:block;color:var(--green);margin-bottom:4px;}
+.cart-bar{position:fixed;bottom:0;left:0;right:0;background:linear-gradient(90deg,var(--green-dark),var(--green));color:var(--silver);padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:100;border-top:3px solid var(--silver);}
+.cart-info{font-size:.8rem;flex:1;}
+button.clear-cart{background:#7a2b2b;color:#fff;border:none;padding:9px 12px;border-radius:10px;font-family:inherit;font-weight:700;cursor:pointer;font-size:.78rem;}
+button.checkout{background:linear-gradient(135deg,var(--silver),#e4e8eb);color:var(--green-dark);border:none;padding:10px 14px;border-radius:10px;font-weight:900;font-family:inherit;cursor:pointer;font-size:.82rem;}
+button.checkout:disabled{opacity:.5;}
+.progress-wrap{padding:6px 18px;background:var(--cream-dark);font-size:.75rem;color:var(--green);}
+.progress-bar{height:8px;background:#dce4df;border-radius:8px;overflow:hidden;margin-top:4px;}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--green-light),var(--silver));width:0%;transition:width .4s;}
+.discount-ticker{background:linear-gradient(90deg,var(--green-dark),var(--silver),var(--green-dark));color:#fff;font-size:.76rem;padding:6px;overflow:hidden;white-space:nowrap;font-weight:700;}
+.discount-ticker span{display:inline-block;padding-right:100%;animation:slide 14s linear infinite;}
+@keyframes slide{0%{transform:translateX(0);}100%{transform:translateX(-100%);}}
+.modal-overlay{position:fixed;inset:0;background:rgba(10,30,20,.7);display:none;align-items:center;justify-content:center;z-index:200;padding:16px;}
+.modal-overlay.show{display:flex;}
+.modal{background:var(--cream);color:var(--text-dark);border-radius:22px;max-width:490px;width:100%;padding:22px 18px;border:2px solid var(--silver);max-height:88vh;overflow-y:auto;}
+.modal h3{color:var(--green);text-align:center;margin-bottom:14px;}
+.modal label{display:block;font-size:.82rem;font-weight:700;margin-bottom:4px;color:var(--green);}
+.modal input,.modal textarea{width:100%;padding:10px;border-radius:11px;border:1px solid var(--silver);margin-bottom:10px;font-family:inherit;font-size:.86rem;background:var(--white);color:var(--text-dark);}
+.delivery-cards{display:flex;gap:10px;margin-bottom:12px;}
+.delivery-card{flex:1;background:var(--white);border:2px solid var(--silver);border-radius:16px;padding:12px;cursor:pointer;text-align:center;transition:.25s;}
+.delivery-card.selected{border-color:var(--green);box-shadow:0 0 0 3px rgba(15,81,50,.18);}
+.modal-buttons{display:flex;gap:8px;flex-wrap:wrap;}
+.modal-buttons button{flex:1;min-width:100px;padding:12px;border-radius:11px;border:none;font-family:inherit;font-weight:700;cursor:pointer;font-size:.82rem;}
+.btn-copy{background:var(--silver);color:var(--green-dark);}
+.btn-print{background:#5a6a60;color:#fff;}
+.btn-pay{background:linear-gradient(135deg,var(--green-light),var(--green));color:#fff;}
+.btn-send{background:var(--green);color:var(--silver);}
+.btn-close{background:#d8c9a8;color:var(--green-dark);margin-top:8px;width:100%;padding:11px;border-radius:11px;border:none;font-family:inherit;font-weight:700;cursor:pointer;}
+.pay-note{margin-top:10px;background:#f0f6f2;border:1px dashed var(--green);border-radius:12px;padding:10px;font-size:.78rem;color:var(--green-dark);}
+.card-number{font-size:1rem;font-weight:900;letter-spacing:2px;color:var(--green);margin-top:4px;direction:ltr;text-align:center;}
+.toast{position:fixed;bottom:110px;right:16px;background:var(--green-dark);color:var(--silver);padding:12px 18px;border-radius:12px;font-size:.82rem;z-index:300;opacity:0;transform:translateY(10px);transition:.3s;pointer-events:none;border:1px solid var(--silver);}
+.toast.show{opacity:1;transform:none;}
+.fab{position:fixed;left:16px;bottom:120px;display:flex;flex-direction:column;gap:10px;z-index:120;}
+.fab a,.fab button{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;text-decoration:none;border:none;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);}
+.fab .eita{background:linear-gradient(135deg,var(--green),var(--green-light));}
+.fab .chat{background:linear-gradient(135deg,var(--silver),#aab2b9);color:var(--green-dark);}
+.fab .top{background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--silver);}
+.chat-box{position:fixed;bottom:110px;left:16px;width:350px;max-width:92vw;height:490px;max-height:76vh;background:var(--cream);border:2px solid var(--silver);border-radius:24px;z-index:150;display:none;flex-direction:column;overflow:hidden;}
+.chat-box.show{display:flex;}
+.chat-header{background:linear-gradient(135deg,var(--green-dark),var(--green));color:var(--silver);padding:14px 16px;display:flex;align-items:center;gap:10px;}
+.chat-avatar{width:38px;height:38px;border-radius:50%;background:var(--silver);display:flex;align-items:center;justify-content:center;font-size:1.2rem;}
+.chat-title{flex:1;font-weight:900;font-size:.95rem;}
+.chat-body{padding:14px;flex:1;overflow-y:auto;font-size:.84rem;display:flex;flex-direction:column;gap:10px;}
+.chat-msg{background:#fff;border-radius:16px 16px 16px 4px;padding:10px 14px;align-self:flex-start;max-width:88%;border:1px solid #e8e2d4;}
+.chat-msg.user{background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--silver);align-self:flex-end;}
+.chat-suggestions{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px;border-top:1px solid var(--silver);}
+.chat-suggestions button{background:var(--cream-dark);color:var(--green);border:1px solid var(--silver);padding:6px 10px;border-radius:20px;font-family:inherit;font-size:.72rem;cursor:pointer;font-weight:700;}
+.chat-input{display:flex;padding:10px;gap:6px;border-top:1px solid var(--silver);}
+.chat-input input{flex:1;padding:10px 14px;border-radius:22px;border:1px solid var(--silver);font-family:inherit;font-size:.84rem;}
+.chat-input button{background:var(--silver);color:var(--green-dark);border:none;width:42px;height:42px;border-radius:50%;font-size:1rem;cursor:pointer;font-weight:900;}
+footer{background:linear-gradient(135deg,var(--green-dark),var(--green));color:var(--silver);padding:26px 18px;margin-top:26px;font-size:.82rem;border-top:4px solid var(--silver);}
+.footer-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;text-align:right;}
+.footer-grid h4{color:var(--silver);margin-bottom:8px;font-size:.95rem;}
+.footer-grid a{display:block;color:#e4e8eb;text-decoration:none;margin-bottom:6px;cursor:pointer;font-size:.8rem;}
+.footer-bottom{text-align:center;margin-top:18px;border-top:1px solid rgba(192,198,204,.3);padding-top:12px;font-size:.78rem;}
+.brand-sign{text-align:center;font-size:.78rem;color:var(--green);font-weight:700;margin-top:18px;padding:8px;border-top:1px dashed var(--silver);}
+@media(max-width:480px){header h1{font-size:1.6rem;}.card-icon-wrap{height:170px;}.card-icon-big{font-size:4rem;}.chat-box{left:8px;bottom:105px;width:94vw;}.mini-card{width:170px;}}
+</style>
+</head>
+<body>
+
+<div class="top-strip">
+  <span>📍 آدرس: یزد (برای ویرایش توسط فلاحتی)</span>
+  <span>📞 ۰۹۳۶۲۴۶۵۶۵۵</span>
+  <span>🕒 به‌روزرسانی قیمت: امروز</span>
+</div>
+
+<header>
+  <div class="logo-wrap">
+    <svg class="logo-svg" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e4e8eb"/><stop offset="50%" stop-color="#c0c6cc"/><stop offset="100%" stop-color="#8a949c"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1f6f5c"/><stop offset="100%" stop-color="#0a3a24"/></linearGradient>
+      </defs>
+      <circle cx="70" cy="70" r="66" fill="#0a3a24" stroke="url(#g1)" stroke-width="3"/>
+      <circle cx="70" cy="70" r="58" fill="none" stroke="#c0c6cc" stroke-width="1.2" stroke-dasharray="7 3"/>
+      <circle cx="70" cy="70" r="50" fill="url(#g2)" stroke="#e4e8eb" stroke-width="1.4"/>
+      <path d="M70 30 C55 40,52 58,58 72 C62 82,67 86,70 98 C73 86,78 82,82 72 C88 58,85 40,70 30 Z" fill="url(#g1)"/>
+      <path d="M70 40 C62 47,60 58,63 68 C65 74,68 77,70 86 C72 77,75 74,77 68 C80 58,78 47,70 40 Z" fill="#0f5132"/>
+      <path d="M45 92 Q70 102 95 92" fill="none" stroke="#c0c6cc" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="70" cy="52" r="3.6" fill="#e4e8eb"/>
+    </svg>
+    <h1>نوید سلامتی</h1>
+    <p>محصولات رژیمی و بدون قند | مدیریت: فلاحتی</p>
+    <div class="badge">سلامت • کیفیت • اعتماد</div>
+  </div>
+</header>
+
+<div class="welcome-bar">سلام 👋 به نوید سلامتی خوش آمدید</div>
+<div class="discount-ticker"><span>🎁 تخفیف پلکانی: خرید بالای ۲ میلیون تومان ۵٪ • بالای ۳ میلیون تومان ۷٪ • ارسال رایگان بالای ۴ میلیون تومان</span></div>
+
+<div class="toolbar">
+  <input type="text" id="searchInput" placeholder="جستجوی محصول...">
+  <button id="voiceBtn">🎤</button>
+  <button id="themeBtn">🌙</button>
+  <button id="notifBtn">🔔</button>
+</div>
+
+<nav>
+  <a class="active" data-page="home">صفحه اصلی</a>
+  <a data-page="sugarfree">بدون قند</a>
+  <a data-page="protein">پروتئینی</a>
+  <a data-page="snacks">تنقلات رژیمی</a>
+  <a data-page="drinks">نوشیدنی‌ها</a>
+  <a data-page="contact">تماس</a>
+</nav>
+
+<div class="page active" id="page-home">
+  <section>
+    <h2 class="section-title">به نوید سلامتی خوش آمدید</h2>
+    <div class="divider"></div>
+    <p style="text-align:center;color:#5a6a60;margin-bottom:16px;">فروشگاه نوید سلامتی با مدیریت <b>فلاحتی</b>، عرضه‌کننده محصولات رژیمی، بدون قند و سالم برای سبک زندگی بهتر.</p>
+    <h3 style="text-align:center;color:var(--green);margin-top:16px;">ویترین محصولات</h3>
+    <div class="showcase"><div class="showcase-track" id="showcaseTrack"></div></div>
+    <h3 style="text-align:center;color:var(--green);margin-top:20px;">چرا نوید سلامتی؟</h3>
+    <div class="features">
+      <div class="feature"><b>بدون قند</b>محصولات مناسب دیابتی‌ها</div>
+      <div class="feature"><b>رژیمی</b>کم‌کالری و سالم</div>
+      <div class="feature"><b>ارسال سریع</b>بسته‌بندی مطمئن</div>
+      <div class="feature"><b>مشاوره تغذیه</b>راهنمایی در چت‌بات</div>
+    </div>
+    <div class="brand-sign">نوید سلامتی؛ انتخابی سالم برای زندگی بهتر</div>
+  </section>
+</div>
+
+<div class="page" id="page-sugarfree"><section><h2 class="section-title">بدون قند</h2><div class="divider"></div><div class="products" data-cat="sugarfree"></div></section></div>
+<div class="page" id="page-protein"><section><h2 class="section-title">پروتئینی</h2><div class="divider"></div><div class="products" data-cat="protein"></div></section></div>
+<div class="page" id="page-snacks"><section><h2 class="section-title">تنقلات رژیمی</h2><div class="divider"></div><div class="products" data-cat="snacks"></div></section></div>
+<div class="page" id="page-drinks"><section><h2 class="section-title">نوشیدنی‌ها</h2><div class="divider"></div><div class="products" data-cat="drinks"></div></section></div>
+
+<div class="page" id="page-contact">
+  <section>
+    <h2 class="section-title">تماس با ما</h2>
+    <div class="divider"></div>
+    <div class="features">
+      <div class="feature"><b>مدیریت</b>فلاحتی</div>
+      <div class="feature"><b>شماره تماس</b>۰۹۳۶۲۴۶۵۶۵۵</div>
+      <div class="feature"><b>ایتا</b><a href="https://eitaa.com/Amirliaghi" target="_blank" style="color:var(--green);font-weight:700;">eitaa.com/Amirliaghi</a></div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div><h4>نوید سلامتی</h4><a onclick="openInfo('about')">درباره ما</a><a onclick="openInfo('contact')">تماس با ما</a></div>
+    <div><h4>خدمات مشتریان</h4><a onclick="openInfo('faq')">سوالات متداول</a><a onclick="openInfo('privacy')">حریم خصوصی</a></div>
+    <div><h4>راهنمای خرید</h4><a onclick="openInfo('howto')">نحوه ثبت سفارش</a><a onclick="openInfo('pay')">شیوه پرداخت</a></div>
+    <div><h4>ارتباط</h4><a href="https://eitaa.com/Amirliaghi" target="_blank">📱 ایتا</a><a onclick="toggleChat()">💬 مشاوره تغذیه</a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>نوید سلامتی | مدیریت: فلاحتی</p>
+    <p>تمامی حقوق محفوظ است ©</p>
+  </div>
+</footer>
+
+<div class="progress-wrap" id="progressWrap" style="display:none;">
+  <span id="progressText"></span>
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+</div>
+
+<div class="cart-bar">
+  <div class="cart-info" id="cartInfo">سبد سفارش خالی است</div>
+  <button class="clear-cart" id="clearCartBtn">حذف خرید</button>
+  <button class="checkout" id="checkoutBtn" disabled>ثبت سفارش</button>
+</div>
+
+<div class="fab">
+  <button class="chat" onclick="toggleChat()">💬</button>
+  <a class="eita" href="https://eitaa.com/Amirliaghi" target="_blank">📱</a>
+  <button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+</div>
+
+<div class="chat-box" id="chatBox">
+  <div class="chat-header"><div class="chat-avatar">🥗</div><div class="chat-title">مشاور تغذیه نوید سلامتی<small>راهنمای انتخاب محصولات رژیمی</small></div><button style="background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer;" onclick="toggleChat()">✕</button></div>
+  <div class="chat-body" id="chatBody"><div class="chat-msg">سلام 👋 من مشاور تغذیه نوید سلامتی هستم. درباره محصولات بدون قند، رژیمی یا پروتئینی بپرسید.</div></div>
+  <div class="chat-suggestions">
+    <button onclick="quickAsk('محصولات بدون قند چی دارید؟')">بدون قند</button>
+    <button onclick="quickAsk('برای دیابت چی پیشنهاد می‌دی؟')">دیابت</button>
+    <button onclick="quickAsk('تنقلات رژیمی چی دارید؟')">تنقلات</button>
+    <button onclick="quickAsk('هزینه ارسال چقدره؟')">ارسال</button>
+    <button onclick="quickAsk('شماره کارت؟')">شماره کارت</button>
+  </div>
+  <div class="chat-input"><input id="chatInput" placeholder="سوال خود را بنویسید..."><button onclick="sendChat()">➤</button></div>
+</div>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <h3>ثبت نهایی سفارش</h3>
+    <div id="orderSummary" style="background:#fff;border-radius:12px;padding:12px;margin-bottom:12px;font-size:.82rem;border:1px dashed var(--silver);"></div>
+    <label>نام و نام خانوادگی *</label><input type="text" id="customerName">
+    <label>شماره تماس *</label><input type="tel" id="customerPhone">
+    <label>نوع تحویل *</label>
+    <div class="delivery-cards">
+      <div class="delivery-card selected" data-delivery="pickup"><span>🏠</span><b>تحویل حضوری</b><small>رایگان</small></div>
+      <div class="delivery-card" data-delivery="send"><span>🚚</span><b>ارسال به آدرس</b><small>۵۰,۰۰۰ تومان</small></div>
+    </div>
+    <div id="addressField" style="display:none;"><label>آدرس کامل *</label><textarea id="customerAddress" rows="2"></textarea></div>
+    <label>توضیحات سفارش (اختیاری)</label><textarea id="orderNote" rows="2"></textarea>
+    <div class="pay-note">
+      <b>شماره کارت جهت پرداخت:</b>
+      <div class="card-number">۶۲۱۹۸۶۱۴۴۲۹۴۶۰۷۴</div>
+      <div style="margin-top:6px;">برای تأیید خرید، فیش واریزی را به ایتا ارسال کنید.</div>
+    </div>
+    <div class="modal-buttons">
+      <button class="btn-copy" id="copyOrderBtn">کپی فاکتور</button>
+      <button class="btn-print" id="printOrderBtn">🖨 چاپ</button>
+      <button class="btn-pay" id="payBtn">💳 پرداخت</button>
+      <button class="btn-send" id="sendEitaBtn">ایتا</button>
+    </div>
+    <button class="btn-close" id="closeModalBtn">بستن</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="infoOverlay"><div class="modal" id="infoContent"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+
+const PRODUCTS=[
+  {cat:'sugarfree',name:'شکلات تلخ بدون قند',price:180000,type:'pack',icon:'🍫',desc:'شکلات تلخ ۸۵٪ بدون شکر',tags:['sugar-free','diet']},
+  {cat:'sugarfree',name:'مربای بدون قند',price:150000,type:'pack',icon:'🍯',desc:'مربای رژیمی با شیرین‌کننده طبیعی',tags:['sugar-free']},
+  {cat:'sugarfree',name:'بیسکویت بدون شکر',price:120000,type:'pack',icon:'🍪',desc:'بیسکویت سبوس‌دار بدون قند',tags:['sugar-free','diet']},
+  {cat:'protein',name:'پروتئین وی',price:850000,type:'kgHalf',icon:'💪',desc:'پروتئین وی ایزوله، مناسب ورزشکاران',tags:['protein']},
+  {cat:'protein',name:'بار پروتئینی',price:90000,type:'pack',icon:'🥜',desc:'بار پروتئینی بدون قند',tags:['protein','sugar-free']},
+  {cat:'snacks',name:'چیپس سبزیجات',price:110000,type:'pack',icon:'🥕',desc:'چیپس رژیمی سبزیجات بدون روغن',tags:['diet']},
+  {cat:'snacks',name:'پاپ‌کورن رژیمی',price:80000,type:'pack',icon:'🍿',desc:'پاپ‌کورن بدون کره و قند',tags:['diet']},
+  {cat:'drinks',name:'نوشیدنی استویا',price:140000,type:'pack',icon:'🥤',desc:'نوشیدنی با شیرین‌کننده استویا',tags:['sugar-free']},
+  {cat:'drinks',name:'چای سبز رژیمی',price:160000,type:'kgHalf',icon:'🍵',desc:'چای سبز لاغری و رژیمی',tags:['diet']}
+];
+
+const cart=JSON.parse(localStorage.getItem('cart')||'[]');
+const DELIVERY_FEE=50000;
+const FREE_SHIP=4000000;
+const EITA_URL='https://eitaa.com/Amirliaghi';
+const CARD_NUMBER='6219861442946074';
+let selectedDelivery='pickup';
+
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500);}
+function fmt(n){return n.toLocaleString('fa-IR')+' تومان';}
+function labelUnit(type,qty){
+  if(type==='pack') return `${qty.toLocaleString('fa-IR')} بسته`;
+  return `${qty.toLocaleString('fa-IR')} کیلوگرم`;
+}
+function discountRate(total){if(total>=3000000)return 0.07;if(total>=2000000)return 0.05;return 0;}
+function tagHtml(tags){
+  const map={'sugar-free':'بدون قند','diet':'رژیمی','protein':'پروتئینی'};
+  return (tags||[]).map(t=>`<span class="tag ${t}">${map[t]}</span>`).join('');
+}
+
+PRODUCTS.forEach(p=>{
+  const container=document.querySelector(`.products[data-cat="${p.cat}"]`);
+  if(!container)return;
+  const card=document.createElement('div');
+  card.className='card';
+  card.innerHTML=`
+    <div class="card-icon-wrap"><div class="card-icon-big">${p.icon}</div></div>
+    <div class="badges">${tagHtml(p.tags)}</div>
+    <h3>${p.name}</h3>
+    <p class="desc">${p.desc}</p>
+    <div class="price">${fmt(p.price)}</div>
+    <div class="stock">موجود است</div>
+    <div class="qty-control">
+      <button class="qty-btn plus">+</button>
+      <div class="qty-display">${labelUnit(p.type,1)}</div>
+      <button class="qty-btn minus">–</button>
+    </div>
+    <button class="add">افزودن به سبد</button>
+  `;
+  let qty=1;
+  const disp=card.querySelector('.qty-display');
+  const step=p.type==='pack'?1:0.5;
+  const max=p.type==='pack'?20:5;
+  card.querySelector('.plus').onclick=()=>{qty=Math.min(max,qty+step);disp.textContent=labelUnit(p.type,qty);};
+  card.querySelector('.minus').onclick=()=>{qty=Math.max(1,qty-step);disp.textContent=labelUnit(p.type,qty);};
+  card.querySelector('.add').onclick=()=>{
+    const ex=cart.find(i=>i.name===p.name);
+    if(ex)ex.qty+=qty;else cart.push({name:p.name,price:p.price,qty,type:p.type});
+    localStorage.setItem('cart',JSON.stringify(cart));
+    updateCartUI();showToast('به سبد اضافه شد ✓');
+  };
+  container.appendChild(card);
+});
+
+const track=document.getElementById('showcaseTrack');
+[...PRODUCTS,...PRODUCTS].forEach(p=>{
+  const d=document.createElement('div');d.className='mini-card';
+  d.innerHTML=`<div class="mini-icon">${p.icon}</div><h4>${p.name}</h4><div class="p">${fmt(p.price)}</div>`;
+  track.appendChild(d);
+});
+
+function updateCartUI(){
+  const info=document.getElementById('cartInfo'),btn=document.getElementById('checkoutBtn');
+  const pw=document.getElementById('progressWrap'),pf=document.getElementById('progressFill'),pt=document.getElementById('progressText');
+  if(!cart.length){info.textContent='سبد سفارش خالی است';btn.disabled=true;pw.style.display='none';return;}
+  const tq=cart.reduce((s,i)=>s+i.qty,0),tp=cart.reduce((s,i)=>s+i.qty*i.price,0);
+  info.innerHTML=`<strong>${tq.toLocaleString('fa-IR')} قلم</strong> | جمع: <strong>${fmt(tp)}</strong>`;
+  btn.disabled=false;pw.style.display='block';
+  if(tp>=FREE_SHIP){pt.textContent='🎉 ارسال رایگان فعال شد!';pf.style.width='100%';}
+  else{pt.textContent=`تا ارسال رایگان ${fmt(FREE_SHIP-tp)} مانده`;pf.style.width=Math.min(100,(tp/FREE_SHIP)*100)+'%';}
+}
+updateCartUI();
+
+document.getElementById('clearCartBtn').onclick=()=>{
+  if(!cart.length){showToast('سبد خالی است');return;}
+  if(confirm('آیا از حذف تمام سفارشات مطمئن هستید؟')){cart.length=0;localStorage.removeItem('cart');updateCartUI();showToast('سبد حذف شد ✓');}
+};
+
+document.querySelectorAll('nav a').forEach(a=>{
+  a.onclick=()=>{
+    document.querySelectorAll('nav a').forEach(x=>x.classList.remove('active'));
+    a.classList.add('active');
+    document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+    document.getElementById('page-'+a.dataset.page).classList.add('active');
+    window.scrollTo({top:0,behavior:'smooth'});
+  };
+});
+
+function openInfo(type){
+  const texts={
+    about:'فروشگاه نوید سلامتی با مدیریت فلاحتی، عرضه‌کننده محصولات رژیمی، بدون قند و سالم است.',
+    contact:'مدیریت: فلاحتی | تماس: ۰۹۳۶۲۴۶۵۶۵۵ | ایتا: eitaa.com/Amirliaghi',
+    faq:'هزینه ارسال ۵۰,۰۰۰ تومان و بالای ۴ میلیون تومان رایگان است. پرداخت کارت‌به‌کارت است.',
+    privacy:'اطلاعات شما فقط برای ارسال سفارش استفاده می‌شود.',
+    howto:'محصول را به سبد اضافه کنید، ثبت سفارش بزنید و فاکتور را در ایتا بفرستید.',
+    pay:'پرداخت کارت‌به‌کارت است. شماره کارت: '+CARD_NUMBER
+  };
+  document.getElementById('infoContent').innerHTML=`<h3>اطلاعات</h3><p style="font-size:.88rem;line-height:2;">${texts[type]||''}</p><button class="btn-close" onclick="document.getElementById('infoOverlay').classList.remove('show')">بستن</button>`;
+  document.getElementById('infoOverlay').classList.add('show');
+}
+
+function toggleChat(){document.getElementById('chatBox').classList.toggle('show');}
+function quickAsk(q){document.getElementById('chatInput').value=q;sendChat();}
+function sendChat(){
+  const input=document.getElementById('chatInput'),body=document.getElementById('chatBody');
+  const text=input.value.trim();if(!text)return;
+  body.innerHTML+=`<div class="chat-msg user">${text}</div>`;input.value='';
+  setTimeout(()=>{body.innerHTML+=`<div class="chat-msg">${chatReply(text)}</div>`;body.scrollTop=body.scrollHeight;},500);
+}
+function chatReply(q){
+  const s=q.toLowerCase();
+  if(s.includes('بدون قند')||s.includes('دیابت')) return '🍫 محصولات بدون قند ما شامل شکلات تلخ، مربای رژیمی، بیسکویت بدون شکر و نوشیدنی استویا هستند.';
+  if(s.includes('پروتئین')) return '💪 پروتئین وی و بار پروتئینی موجود است.';
+  if(s.includes('تنقلات')||s.includes('چیپس')) return '🥕 چیپس سبزیجات و پاپ‌کورن رژیمی بدون روغن و قند موجود است.';
+  if(s.includes('ارسال')) return '🚚 هزینه ارسال ۵۰,۰۰۰ تومان و بالای ۴ میلیون تومان رایگان است.';
+  if(s.includes('پرداخت')||s.includes('کارت')) return '💳 شماره کارت: '+CARD_NUMBER+' — فیش را به ایتا بفرستید.';
+  if(s.includes('قیمت')) return PRODUCTS.map(p=>`${p.name}: ${fmt(p.price)}`).join('<br>');
+  return 'سوال شما ثبت شد. برای پاسخ دقیق‌تر به ایتا پیام دهید:<br><a href="'+EITA_URL+'" target="_blank">'+EITA_URL+'</a>';
+}
+
+const searchInput=document.getElementById('searchInput');
+searchInput.oninput=()=>{
+  const q=searchInput.value.trim();
+  document.querySelectorAll('.card').forEach(c=>{c.style.display=c.textContent.includes(q)?'flex':'none';});
+};
+
+document.getElementById('themeBtn').onclick=()=>document.body.classList.toggle('dark');
+
+document.querySelectorAll('.delivery-card').forEach(card=>{
+  card.onclick=()=>{
+    document.querySelectorAll('.delivery-card').forEach(c=>c.classList.remove('selected'));
+    card.classList.add('selected');
+    selectedDelivery=card.dataset.delivery;
+    document.getElementById('addressField').style.display=selectedDelivery==='send'?'block':'none';
+  };
+});
+
+document.getElementById('checkoutBtn').onclick=()=>{
+  let html='',total=0;
+  cart.forEach(i=>{const sub=i.qty*i.price;total+=sub;html+=`<div style="display:flex;justify-content:space-between;padding:4px 0;"><span>${i.name} × ${labelUnit(i.type,i.qty)}</span><span>${fmt(sub)}</span></div>`;});
+  const dr=discountRate(total);
+  if(dr){const d=total*dr;html+=`<div style="display:flex;justify-content:space-between;padding:4px 0;color:var(--green-light);"><span>تخفیف ${dr*100}٪</span><span>-${fmt(d)}</span></div>`;total-=d;}
+  if(selectedDelivery==='send'){const fee=total>=FREE_SHIP?0:DELIVERY_FEE;total+=fee;html+=`<div style="display:flex;justify-content:space-between;padding:4px 0;"><span>هزینه ارسال</span><span>${fee?fmt(fee):'رایگان'}</span></div>`;}
+  html+=`<div style="display:flex;justify-content:space-between;padding:4px 0;font-weight:900;color:var(--green);"><span>جمع کل</span><span>${fmt(total)}</span></div>`;
+  document.getElementById('orderSummary').innerHTML=html;
+  document.getElementById('modalOverlay').classList.add('show');
+};
+document.getElementById('closeModalBtn').onclick=()=>document.getElementById('modalOverlay').classList.remove('show');
+
+function buildOrderText(){
+  const name=document.getElementById('customerName').value.trim(),phone=document.getElementById('customerPhone').value.trim(),address=document.getElementById('customerAddress').value.trim(),note=document.getElementById('orderNote').value.trim();
+  const now=new Date();
+  let text=`🧾 فاکتور نوید سلامتی\n📅 ${now.toLocaleDateString('fa-IR')} | ⏰ ${now.toLocaleTimeString('fa-IR',{hour:'2-digit',minute:'2-digit'})}\n👤 نام: ${name||'---'}\n📞 تماس: ${phone||'---'}\n🚚 تحویل: ${selectedDelivery==='pickup'?'حضوری':'ارسال'}\n`;
+  if(selectedDelivery==='send'&&address)text+=`📍 آدرس: ${address}\n`;
+  if(note)text+=`📝 توضیحات: ${note}\n`;
+  let total=0;cart.forEach(i=>{const s=i.qty*i.price;total+=s;text+=`• ${i.name} × ${labelUnit(i.type,i.qty)} = ${fmt(s)}\n`;});
+  const dr=discountRate(total);if(dr){const d=total*dr;text+=`• تخفیف ${dr*100}٪ = -${fmt(d)}\n`;total-=d;}
+  if(selectedDelivery==='send'){const fee=total>=FREE_SHIP?0:DELIVERY_FEE;total+=fee;text+=`• هزینه ارسال = ${fee?fmt(fee):'رایگان'}\n`;}
+  text+=`\n💰 جمع کل: ${fmt(total)}\n💳 شماره کارت: ${CARD_NUMBER}`;
+  return text;
+}
+document.getElementById('copyOrderBtn').onclick=async()=>{const t=buildOrderText();try{await navigator.clipboard.writeText(t);showToast('فاکتور کپی شد ✓');}catch(e){}};
+document.getElementById('printOrderBtn').onclick=()=>window.print();
+document.getElementById('payBtn').onclick=()=>window.open(EITA_URL+'?text='+encodeURIComponent(buildOrderText()),'_blank');
+document.getElementById('sendEitaBtn').onclick=()=>window.open(EITA_URL,'_blank');
+
+/* شمارنده بازدید ثابت روزانه */
+(function(){
+  const today=new Date().toISOString().slice(0,10);
+  let views=parseInt(localStorage.getItem('navid_viewsDate')===today?localStorage.getItem('navid_viewsCount'):'');
+  if(!views){views=Math.floor(50+Math.random()*251);localStorage.setItem('navid_viewsDate',today);localStorage.setItem('navid_viewsCount',views);}
+  // اگر خواستی این عدد را در صفحه اصلی نمایش بده، می‌توانی یک span اضافه کنی
+})();
+</script>
+</body>
+  </html>
