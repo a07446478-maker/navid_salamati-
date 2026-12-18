@@ -19,7 +19,6 @@ html{scroll-behavior:smooth;}
 body{font-family:'Vazirmatn',sans-serif;background:var(--pearl);color:var(--charcoal);line-height:1.8;padding-bottom:150px;overflow-x:hidden;transition:.3s;}
 body.dark{--pearl:#151a17;--pearl-2:#1e2521;--charcoal:#eef2ef;--gray:#9aa8a1;--white:#1e2521;background:#151a17;color:#eef2ef;}
 
-/* هدر مینیمال */
 .app-header{background:linear-gradient(160deg,var(--mint),var(--mint-dark));color:#fff;padding:26px 20px 34px;border-radius:0 0 34px 34px;position:relative;overflow:hidden;}
 .app-header::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.08);}
 .app-header::before{content:"";position:absolute;left:-30px;bottom:-60px;width:140px;height:140px;border-radius:50%;background:rgba(212,175,55,.18);}
@@ -27,30 +26,28 @@ body.dark{--pearl:#151a17;--pearl-2:#1e2521;--charcoal:#eef2ef;--gray:#9aa8a1;--
 .h-logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;}
 .h-logo svg{width:42px;height:42px;}
 .h-actions{display:flex;gap:8px;}
-.h-actions button{width:40px;height:40px;border-radius:50%;border:none;background:rgba(255,255,255,.15);color:#fff;font-size:1.05rem;cursor:pointer;backdrop-filter:blur(4px);}
+.h-actions button{width:40px;height:40px;border-radius:50%;border:none;background:rgba(255,255,255,.15);color:#fff;font-size:1.05rem;cursor:pointer;}
 .h-greet{position:relative;z-index:2;margin-top:18px;}
-.h-greet h1{font-size:1.5rem;font-weight:900;line-height:1.4;}
+.h-greet h1{font-size:1.5rem;font-weight:900;}
 .h-greet p{font-size:.85rem;opacity:.9;margin-top:4px;}
-.search-bar{position:relative;z-index:2;margin-top:16px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);border-radius:16px;padding:10px 14px;backdrop-filter:blur(6px);}
+.search-bar{position:relative;z-index:2;margin-top:16px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);border-radius:16px;padding:10px 14px;}
 .search-bar input{flex:1;border:none;background:transparent;color:#fff;font-family:inherit;font-size:.88rem;outline:none;}
 .search-bar input::placeholder{color:rgba(255,255,255,.75);}
 .search-bar span{font-size:1rem;}
 
-/* انتخاب هدف */
 .goal-section{padding:18px 16px 0;}
 .goal-title{font-weight:700;font-size:.9rem;margin-bottom:10px;color:var(--gray);}
-.goal-chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;}
+.goal-chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;}
 .goal-chips::-webkit-scrollbar{display:none;}
 .goal-chip{flex:0 0 auto;padding:9px 18px;border-radius:30px;border:1.5px solid var(--pearl-2);background:var(--white);font-family:inherit;font-weight:700;font-size:.8rem;cursor:pointer;color:var(--charcoal);transition:.2s;}
 .goal-chip.active{background:var(--mint);color:#fff;border-color:var(--mint);}
 
-/* بخش‌ها */
 main{padding:16px;}
 .section{margin-bottom:26px;}
 .section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
 .section-head h2{font-size:1.05rem;font-weight:900;}
 .section-head a{font-size:.78rem;color:var(--mint);font-weight:700;cursor:pointer;}
-.h-scroll{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none;}
+.h-scroll{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;}
 .h-scroll::-webkit-scrollbar{display:none;}
 .deal-card{flex:0 0 160px;background:var(--white);border-radius:20px;padding:14px;box-shadow:var(--shadow);text-align:center;position:relative;}
 .deal-card .ic{font-size:2.8rem;display:block;margin-bottom:6px;}
@@ -58,7 +55,6 @@ main{padding:16px;}
 .deal-card .p{font-size:.8rem;font-weight:900;color:var(--mint);}
 .deal-card .timer{position:absolute;top:8px;left:8px;font-size:.62rem;font-weight:700;color:var(--danger);background:#fdecea;padding:2px 6px;border-radius:8px;direction:ltr;}
 
-/* شبکه محصولات */
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
 .prod{background:var(--white);border-radius:var(--r);padding:12px;box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column;transition:.25s;}
 .prod:hover{transform:translateY(-4px);}
@@ -69,25 +65,23 @@ main{padding:16px;}
 .prod .p-cal{font-size:.64rem;color:var(--gray);background:var(--pearl);padding:2px 7px;border-radius:8px;}
 .prod .p-price{font-weight:900;font-size:.88rem;color:var(--mint);}
 .qty-pill{display:flex;align-items:center;justify-content:space-between;background:var(--pearl);border-radius:30px;padding:4px;margin-bottom:8px;}
-.qty-pill button{width:30px;height:30px;border-radius:50%;border:none;background:var(--white);font-weight:900;cursor:pointer;color:var(--mint);font-size:1.05rem;box-shadow:0 2px 6px rgba(0,0,0,.06);}
+.qty-pill button{width:30px;height:30px;border-radius:50%;border:none;background:var(--white);font-weight:900;cursor:pointer;color:var(--mint);font-size:1.05rem;}
 .qty-pill .q-val{font-size:.78rem;font-weight:700;}
-.add-fab{position:absolute;bottom:12px;left:12px;width:36px;height:36px;border-radius:50%;border:none;background:var(--mint);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 6px 14px rgba(13,122,95,.35);transition:.2s;}
+.add-fab{position:absolute;bottom:12px;left:12px;width:36px;height:36px;border-radius:50%;border:none;background:var(--mint);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 6px 14px rgba(13,122,95,.35);}
 .add-fab:active{transform:scale(.9);}
 .badge{position:absolute;top:10px;right:10px;font-size:.6rem;font-weight:700;padding:3px 8px;border-radius:10px;background:var(--gold);color:#232a26;}
 
-/* منوی پایین */
 .bottom-nav{position:fixed;bottom:0;left:0;right:0;background:var(--white);border-top:1px solid var(--pearl-2);display:flex;justify-content:space-around;padding:10px 8px 14px;z-index:90;box-shadow:0 -6px 20px rgba(0,0,0,.06);}
 .bottom-nav button{background:none;border:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-family:inherit;font-size:.66rem;font-weight:700;color:var(--gray);cursor:pointer;transition:.2s;}
 .bottom-nav button .ic{font-size:1.3rem;}
 .bottom-nav button.active{color:var(--mint);}
 
-/* سبد کشویی */
 .cart-overlay{position:fixed;inset:0;background:rgba(20,30,25,.6);z-index:180;opacity:0;pointer-events:none;transition:.3s;}
 .cart-overlay.show{opacity:1;pointer-events:auto;}
-.cart-drawer{position:fixed;left:0;right:0;bottom:0;background:var(--pearl);border-radius:28px 28px 0 0;z-index:190;padding:18px 16px 28px;transform:translateY(100%);transition:.35s cubic-bezier(.2,.9,.3,1);max-height:85vh;overflow-y:auto;}
+.cart-drawer{position:fixed;left:0;right:0;bottom:0;background:var(--pearl);border-radius:28px 28px 0 0;z-index:190;padding:18px 16px 28px;transform:translateY(100%);transition:.35s;max-height:85vh;overflow-y:auto;}
 .cart-drawer.show{transform:translateY(0);}
 .drag-handle{width:44px;height:5px;border-radius:5px;background:var(--pearl-2);margin:0 auto 14px;}
-.cart-drawer h3{font-size:1rem;font-weight:900;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;}
+.cart-drawer h3{font-size:1rem;font-weight:900;margin-bottom:12px;display:flex;justify-content:space-between;}
 .cart-drawer h3 span{font-size:.75rem;color:var(--gray);font-weight:400;}
 .cart-item{display:flex;align-items:center;gap:10px;background:var(--white);border-radius:14px;padding:10px;margin-bottom:8px;}
 .cart-item .ci-ic{font-size:1.6rem;}
@@ -102,10 +96,9 @@ main{padding:16px;}
 .btn-clear{background:var(--pearl-2);color:var(--charcoal);}
 .btn-checkout{background:var(--mint);color:#fff;}
 
-/* فاکتور */
 .invoice-overlay{position:fixed;inset:0;background:rgba(15,25,20,.7);z-index:200;display:none;align-items:center;justify-content:center;padding:16px;}
 .invoice-overlay.show{display:flex;}
-.invoice{background:var(--white);border-radius:24px;max-width:460px;width:100%;padding:22px 18px;max-height:88vh;overflow-y:auto;box-shadow:0 24px 70px rgba(0,0,0,.4);}
+.invoice{background:var(--white);border-radius:24px;max-width:460px;width:100%;padding:22px 18px;max-height:88vh;overflow-y:auto;}
 .invoice .inv-head{text-align:center;margin-bottom:16px;padding-bottom:14px;border-bottom:2px dashed var(--pearl-2);}
 .invoice .inv-head h3{color:var(--mint);font-weight:900;font-size:1.15rem;}
 .invoice .inv-head p{font-size:.72rem;color:var(--gray);margin-top:3px;}
@@ -125,9 +118,7 @@ main{padding:16px;}
 .ib-eita{background:var(--mint);color:#fff;}
 .ib-close{width:100%;margin-top:8px;padding:11px;border-radius:12px;border:none;background:transparent;color:var(--gray);font-family:inherit;font-weight:700;cursor:pointer;}
 
-/* چت */
 .chat-fab{position:fixed;bottom:95px;right:16px;width:54px;height:54px;border-radius:50%;border:none;background:linear-gradient(135deg,var(--mint),var(--mint-dark));color:#fff;font-size:1.4rem;cursor:pointer;box-shadow:0 10px 24px rgba(13,122,95,.4);z-index:120;}
-.chat-fab::after{content:"";position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:2px solid var(--white);}
 .chat-window{position:fixed;bottom:95px;right:16px;width:340px;max-width:92vw;height:470px;max-height:75vh;background:var(--white);border-radius:24px;z-index:150;display:none;flex-direction:column;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.35);}
 .chat-window.show{display:flex;}
 .chat-head{background:linear-gradient(135deg,var(--mint),var(--mint-dark));color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;}
@@ -145,7 +136,6 @@ main{padding:16px;}
 .chat-input-row input{flex:1;padding:10px 14px;border-radius:22px;border:1.5px solid var(--pearl-2);font-family:inherit;font-size:.82rem;background:var(--pearl);color:var(--charcoal);}
 .chat-input-row button{width:42px;height:42px;border-radius:50%;border:none;background:var(--mint);color:#fff;font-size:1rem;cursor:pointer;}
 
-/* صفحه معرفی */
 .page-section{display:none;}
 .page-section.active{display:block;}
 .about-card{background:var(--white);border-radius:22px;padding:18px;box-shadow:var(--shadow);font-size:.85rem;}
@@ -155,38 +145,27 @@ main{padding:16px;}
 .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:12px;}
 .contact-item{background:var(--white);border-radius:16px;padding:14px;text-align:center;box-shadow:var(--shadow);}
 .contact-item .ic{font-size:1.6rem;display:block;margin-bottom:4px;}
-.contact-item b{font-size:.78rem;display:block;color:var(--charcoal);}
+.contact-item b{font-size:.78rem;display:block;}
 .contact-item small{font-size:.7rem;color:var(--gray);}
 .toast{position:fixed;bottom:160px;left:50%;transform:translateX(-50%) translateY(10px);background:var(--charcoal);color:#fff;padding:11px 20px;border-radius:30px;font-size:.8rem;z-index:300;opacity:0;transition:.3s;pointer-events:none;white-space:nowrap;}
-body.dark .toast{background:#fff;color:#151a17;}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
-@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);}.app-header{border-radius:0 0 40px 40px;}}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);}}
 </style>
 </head>
 <body>
 
-<!-- هدر -->
 <header class="app-header">
   <div class="h-top">
     <div class="h-logo">
       <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="rgba(255,255,255,.15)"/><path d="M24 10 C17 16,15 26,19 34 C21 38,23 40,24 43 C25 40,27 38,29 34 C33 26,31 16,24 10 Z" fill="#fff"/><path d="M24 15 C20 19,19 26,21 31 C22 34,23 35,24 37 C25 35,26 34,27 31 C29 26,28 19,24 15 Z" fill="#0d7a5f"/><circle cx="24" cy="20" r="2" fill="#d4af37"/></svg>
       <span>نوید سلامتی</span>
     </div>
-    <div class="h-actions">
-      <button id="darkBtn" title="حالت شب">🌙</button>
-    </div>
+    <div class="h-actions"><button id="darkBtn">🌙</button></div>
   </div>
-  <div class="h-greet">
-    <h1>سلام 👋</h1>
-    <p>مدیریت: فلاحتی • محصولات سالم و رژیمی</p>
-  </div>
-  <div class="search-bar">
-    <span>🔍</span>
-    <input id="searchInput" placeholder="جستجوی محصول...">
-  </div>
+  <div class="h-greet"><h1>سلام 👋</h1><p>مدیریت: فلاحتی • محصولات سالم و رژیمی</p></div>
+  <div class="search-bar"><span>🔍</span><input id="searchInput" placeholder="جستجوی محصول..."></div>
 </header>
 
-<!-- انتخاب هدف -->
 <div class="goal-section">
   <div class="goal-title">هدف سلامتی شما چیست؟</div>
   <div class="goal-chips" id="goalChips">
@@ -198,7 +177,6 @@ body.dark .toast{background:#fff;color:#151a17;}
 </div>
 
 <main>
-  <!-- صفحه خانه -->
   <div class="page-section active" id="page-home">
     <div class="section">
       <div class="section-head"><h2>🔥 پیشنهاد امروز</h2></div>
@@ -210,7 +188,6 @@ body.dark .toast{background:#fff;color:#151a17;}
     </div>
   </div>
 
-  <!-- صفحه درباره -->
   <div class="page-section" id="page-about">
     <div class="about-card">
       <h3>درباره نوید سلامتی</h3>
@@ -226,7 +203,6 @@ body.dark .toast{background:#fff;color:#151a17;}
   </div>
 </main>
 
-<!-- منوی پایین -->
 <nav class="bottom-nav">
   <button class="active" data-page="home"><span class="ic">🏠</span>خانه</button>
   <button data-page="about"><span class="ic">ℹ️</span>درباره</button>
@@ -234,7 +210,6 @@ body.dark .toast{background:#fff;color:#151a17;}
   <button id="navChat"><span class="ic">💬</span>مشاوره</button>
 </nav>
 
-<!-- سبد کشویی -->
 <div class="cart-overlay" id="cartOverlay"></div>
 <div class="cart-drawer" id="cartDrawer">
   <div class="drag-handle"></div>
@@ -247,7 +222,6 @@ body.dark .toast{background:#fff;color:#151a17;}
   </div>
 </div>
 
-<!-- فاکتور -->
 <div class="invoice-overlay" id="invoiceOverlay">
   <div class="invoice">
     <div class="inv-head"><h3>🧾 فاکتور سفارش</h3><p>نوید سلامتی • مدیریت فلاحتی</p></div>
@@ -263,7 +237,7 @@ body.dark .toast{background:#fff;color:#151a17;}
       <div id="addrWrap" style="display:none;"><label>آدرس کامل *</label><textarea id="cAddr" rows="2"></textarea></div>
       <label>توضیحات (اختیاری)</label><textarea id="cNote" rows="2"></textarea>
     </div>
-    <div class="pay-info">💳 شماره کارت جهت پرداخت:<div class="cn">۶۲۱۹۸۶۱۴۴۲۹۴۶۰۷۴</div><div style="margin-top:5px;font-size:.7rem;color:var(--gray);">فیش واریزی را به ایتا ارسال کنید</div></div>
+    <div class="pay-info">💳 شماره کارت:<div class="cn">۶۲۱۹۸۶۱۴۴۲۹۴۶۰۷۴</div><div style="margin-top:5px;font-size:.7rem;color:var(--gray);">فیش واریزی را به ایتا ارسال کنید</div></div>
     <div class="inv-btns">
       <button class="ib-copy" id="copyInv">کپی فاکتور</button>
       <button class="ib-eita" id="sendEita">ارسال در ایتا</button>
@@ -272,7 +246,6 @@ body.dark .toast{background:#fff;color:#151a17;}
   </div>
 </div>
 
-<!-- چت -->
 <button class="chat-fab" id="chatFab">💬</button>
 <div class="chat-window" id="chatWindow">
   <div class="chat-head">
@@ -301,26 +274,23 @@ body.dark .toast{background:#fff;color:#151a17;}
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
 
 const PRODUCTS=[
-  {id:1,cat:'sf',name:'شکلات تلخ بدون قند',price:180000,unit:'بسته',icon:'🍫',desc:'شکلات ۸۵٪ بدون شکر',cal:۱۲,goals:['diabetes','weight']},
-  {id:2,cat:'sf',name:'مربای بدون قند',price:150000,unit:'بسته',icon:'🍯',desc:'شیرین‌کننده طبیعی',cal:۲۵,goals:['diabetes']},
-  {id:3,cat:'sf',name:'بیسکویت بدون شکر',price:120000,unit:'بسته',icon:'🍪',desc:'بیسکویت سبوس‌دار',cal:۴۰,goals:['diabetes','weight']},
-  {id:4,cat:'pr',name:'پروتئین وی',price:850000,unit:'نیم کیلو',icon:'💪',desc:'ایزوله مخصوص ورزشکاران',cal:۱۱۰,goals:['sport']},
-  {id:5,cat:'pr',name:'بار پروتئینی',price:90000,unit:'بسته',icon:'🥜',desc:'بار پروتئینی بدون قند',cal:۸۰,goals:['sport','diabetes']},
-  {id:6,cat:'sn',name:'چیپس سبزیجات',price:110000,unit:'بسته',icon:'🥕',desc:'بدون روغن و قند',cal:۹۰,goals:['weight']},
-  {id:7,cat:'sn',name:'پاپ‌کورن رژیمی',price:80000,unit:'بسته',icon:'🍿',desc:'بدون کره و قند',cal:۷۰,goals:['weight']},
-  {id:8,cat:'dr',name:'نوشیدنی استویا',price:140000,unit:'بسته',icon:'🥤',desc:'شیرین‌کننده استویا',cal:۵,goals:['diabetes','weight']},
-  {id:9,cat:'dr',name:'چای سبز رژیمی',price:160000,unit:'نیم کیلو',icon:'🍵',desc:'چای لاغری و رژیمی',cal:۲,goals:['weight']}
+  {id:1,cat:'sf',name:'شکلات تلخ بدون قند',price:180000,unit:'بسته',icon:'🍫',desc:'شکلات ۸۵٪ بدون شکر',cal:'۱۲',goals:['diabetes','weight']},
+  {id:2,cat:'sf',name:'مربای بدون قند',price:150000,unit:'بسته',icon:'🍯',desc:'شیرین‌کننده طبیعی',cal:'۲۵',goals:['diabetes']},
+  {id:3,cat:'sf',name:'بیسکویت بدون شکر',price:120000,unit:'بسته',icon:'🍪',desc:'بیسکویت سبوس‌دار',cal:'۴۰',goals:['diabetes','weight']},
+  {id:4,cat:'pr',name:'پروتئین وی',price:850000,unit:'نیم کیلو',icon:'💪',desc:'ایزوله مخصوص ورزشکاران',cal:'۱۱۰',goals:['sport']},
+  {id:5,cat:'pr',name:'بار پروتئینی',price:90000,unit:'بسته',icon:'🥜',desc:'بار پروتئینی بدون قند',cal:'۸۰',goals:['sport','diabetes']},
+  {id:6,cat:'sn',name:'چیپس سبزیجات',price:110000,unit:'بسته',icon:'🥕',desc:'بدون روغن و قند',cal:'۹۰',goals:['weight']},
+  {id:7,cat:'sn',name:'پاپ‌کورن رژیمی',price:80000,unit:'بسته',icon:'🍿',desc:'بدون کره و قند',cal:'۷۰',goals:['weight']},
+  {id:8,cat:'dr',name:'نوشیدنی استویا',price:140000,unit:'بسته',icon:'🥤',desc:'شیرین‌کننده استویا',cal:'۵',goals:['diabetes','weight']},
+  {id:9,cat:'dr',name:'چای سبز رژیمی',price:160000,unit:'نیم کیلو',icon:'🍵',desc:'چای لاغری و رژیمی',cal:'۲',goals:['weight']}
 ];
 
-let cart=JSON.parse(localStorage.getItem('ns_cart')||'[]');
+let cart=[];
 let activeGoal='all';
-let activePage='home';
-
 const $=id=>document.getElementById(id);
 function fmt(n){return n.toLocaleString('fa-IR')+' تومان';}
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200);}
 
-/* رندر محصولات */
 function renderProducts(){
   const grid=$('productGrid');grid.innerHTML='';
   const q=$('searchInput').value.trim();
@@ -338,7 +308,7 @@ function renderProducts(){
       <h4>${p.name}</h4>
       <div class="p-desc">${p.desc}</div>
       <div class="p-meta"><span class="p-price">${fmt(p.price)}</span><span class="p-cal">${p.unit}</span></div>
-      <div class="qty-pill"><button class="minus">−</button><span class="q-val" data-qty="1">۱ ${p.unit}</span><button class="plus">+</button></div>
+      <div class="qty-pill"><button class="minus">−</button><span class="q-val">۱ ${p.unit}</span><button class="plus">+</button></div>
       <button class="add-fab">+</button>`;
     let qty=1;
     const val=card.querySelector('.q-val');
@@ -347,32 +317,20 @@ function renderProducts(){
     card.querySelector('.add-fab').onclick=()=>{
       const ex=cart.find(i=>i.id===p.id);
       if(ex)ex.qty+=qty;else cart.push({id:p.id,name:p.name,price:p.price,qty,unit:p.unit,icon:p.icon});
-      saveCart();updateCart();toast('به سبد اضافه شد ✓');
+      updateCart();toast('به سبد اضافه شد ✓');
     };
     grid.appendChild(card);
   });
 }
 
-/* پیشنهاد امروز */
 function renderDeals(){
   const s=$('dealScroll');s.innerHTML='';
   PRODUCTS.slice(0,4).forEach(p=>{
     const d=document.createElement('div');d.className='deal-card';
-    d.innerHTML=`<div class="timer" id="tm${p.id}">00:00</div><span class="ic">${p.icon}</span><h4>${p.name}</h4><div class="p">${fmt(p.price)}</div>`;
+    d.innerHTML=`<div class="timer">06:00:00</div><span class="ic">${p.icon}</span><h4>${p.name}</h4><div class="p">${fmt(p.price)}</div>`;
     s.appendChild(d);
   });
-  /* تایمر معکوس */
-  let end=Date.now()+6*3600*1000;
-  setInterval(()=>{
-    const diff=Math.max(0,end-Date.now());
-    const h=String(Math.floor(diff/3600000)).padStart(2,'0');
-    const m=String(Math.floor((diff%3600000)/60000)).padStart(2,'0');
-    const sec=String(Math.floor((diff%60000)/1000)).padStart(2,'0');
-    document.querySelectorAll('.timer').forEach(el=>el.textContent=`${h}:${m}:${sec}`);
-  },1000);
 }
-
-function saveCart(){localStorage.setItem('ns_cart',JSON.stringify(cart));}
 
 function updateCart(){
   const count=cart.reduce((s,i)=>s+i.qty,0);
@@ -385,12 +343,11 @@ function updateCart(){
   cart.forEach(i=>{
     const d=document.createElement('div');d.className='cart-item';
     d.innerHTML=`<span class="ci-ic">${i.icon}</span><div class="ci-info"><div class="ci-name">${i.name}</div><div class="ci-qty">${i.qty.toLocaleString('fa-IR')} ${i.unit}</div></div><div class="ci-price">${fmt(i.qty*i.price)}</div><button class="ci-remove">🗑</button>`;
-    d.querySelector('.ci-remove').onclick=()=>{cart=cart.filter(x=>x.id!==i.id);saveCart();updateCart();};
+    d.querySelector('.ci-remove').onclick=()=>{cart=cart.filter(x=>x.id!==i.id);updateCart();};
     items.appendChild(d);
   });
 }
 
-/* ناوبری پایین */
 document.querySelectorAll('.bottom-nav button[data-page]').forEach(b=>{
   b.onclick=()=>{
     document.querySelectorAll('.bottom-nav button').forEach(x=>x.classList.remove('active'));
@@ -401,14 +358,12 @@ document.querySelectorAll('.bottom-nav button[data-page]').forEach(b=>{
   };
 });
 
-/* سبد کشویی */
 $('navCart').onclick=()=>{$('cartDrawer').classList.add('show');$('cartOverlay').classList.add('show');};
 function closeCart(){$('cartDrawer').classList.remove('show');$('cartOverlay').classList.remove('show');}
 $('cartOverlay').onclick=closeCart;
 
-$('clearCart').onclick=()=>{if(!cart.length)return toast('سبد خالی است');if(confirm('حذف همه اقلام؟')){cart=[];saveCart();updateCart();toast('سبد حذف شد ✓');}};
+$('clearCart').onclick=()=>{if(!cart.length)return toast('سبد خالی است');if(confirm('حذف همه اقلام؟')){cart=[];updateCart();toast('سبد حذف شد ✓');}};
 
-/* فاکتور */
 $('checkoutBtn').onclick=()=>{
   if(!cart.length)return;
   let rows='',total=0;
@@ -440,24 +395,18 @@ function buildInvoice(){
 $('copyInv').onclick=async()=>{const t=buildInvoice();try{await navigator.clipboard.writeText(t);toast('فاکتور کپی شد ✓');}catch(e){}};
 $('sendEita').onclick=()=>{window.open('https://eitaa.com/Amirliaghi','_blank');};
 
-/* فیلتر هدف */
 document.querySelectorAll('.goal-chip').forEach(c=>{
   c.onclick=()=>{
     document.querySelectorAll('.goal-chip').forEach(x=>x.classList.remove('active'));
-    c.classList.add('active');
-    activeGoal=c.dataset.goal;
-    renderProducts();
+    c.classList.add('active');activeGoal=c.dataset.goal;renderProducts();
   };
 });
 
-/* جستجو */
 $('searchInput').oninput=renderProducts;
 $('showAll').onclick=()=>{activeGoal='all';document.querySelectorAll('.goal-chip').forEach(x=>x.classList.remove('active'));document.querySelector('.goal-chip[data-goal="all"]').classList.add('active');renderProducts();};
-
-/* حالت شب */
 $('darkBtn').onclick=()=>{document.body.classList.toggle('dark');};
 
-/* چت */
+$('navChat').onclick=()=>{$('chatWindow').classList.add('show');};
 $('chatFab').onclick=()=>{$('chatWindow').classList.add('show');};
 $('closeChat').onclick=()=>{$('chatWindow').classList.remove('show');};
 $('chatSend').onclick=sendChat;
@@ -466,26 +415,23 @@ function quickAsk(t){$('chatInput').value=t;sendChat();}
 function sendChat(){
   const i=$('chatInput'),b=$('chatBody'),t=i.value.trim();if(!t)return;
   b.innerHTML+=`<div class="chat-msg user">${t}</div>`;i.value='';b.scrollTop=b.scrollHeight;
-  setTimeout(()=>{
-    b.innerHTML+=`<div class="chat-msg">${botReply(t)}</div>`;b.scrollTop=b.scrollHeight;
-  },500);
+  setTimeout(()=>{b.innerHTML+=`<div class="chat-msg">${botReply(t)}</div>`;b.scrollTop=b.scrollHeight;},500);
 }
 function botReply(q){
   const s=q.toLowerCase();
   if(s.includes('بدون قند'))return '🍫 محصولات بدون قند ما: شکلات تلخ، مربای رژیمی، بیسکویت بدون شکر و نوشیدنی استویا.';
-  if(s.includes('دیابت'))return 'برای دیابت، محصولاتی که برچسب «بدون قند» دارند مناسب‌ترند: شکلات تلخ، بار پروتئینی و نوشیدنی استویا.';
+  if(s.includes('دیابت'))return 'برای دیابت، محصولاتی که برچسب «بدون قند» دارند مناسب‌ترند.';
   if(s.includes('وزن')||s.includes('لاغر'))return 'برای کاهش وزن، چیپس سبزیجات، پاپ‌کورن رژیمی و چای سبز پیشنهاد می‌شود.';
   if(s.includes('ورزش')||s.includes('پروتئین'))return 'برای ورزشکاران: پروتئین وی و بار پروتئینی موجود است.';
   if(s.includes('ارسال'))return '🚚 هزینه ارسال ۵۰,۰۰۰ تومان است.';
   if(s.includes('کارت')||s.includes('پرداخت'))return '💳 شماره کارت: ۶۲۱۹۸۶۱۴۴۲۹۴۶۰۷۴';
   if(s.includes('قیمت'))return PRODUCTS.map(p=>`${p.name}: ${fmt(p.price)}`).join('<br>');
-  return 'برای پاسخ دقیق‌تر به ایتا پیام دهید: <a href="https://eitaa.com/Amirliaghi" target="_blank" style="color:var(--mint);font-weight:700;">eitaa.com/Amirliaghi</a>';
+  return 'برای پاسخ دقیق‌تر به ایتا پیام دهید: <a href="https://eitaa.com/Amirliaghi" target="_blank" style="color:#0d7a5f;font-weight:700;">eitaa.com/Amirliaghi</a>';
 }
 
-/* شروع */
 renderProducts();
 renderDeals();
 updateCart();
 </script>
 </body>
-                                                                         </html>
+      </html>
